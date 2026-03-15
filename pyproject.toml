@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "claude-telegram"
+version = "0.1.0"
+description = "🟠 Telegram bridge for Claude Code — notifications, approvals, and remote control"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot[job-queue]>=21.0",
+    "aiohttp>=3.9",
+    "python-dotenv",
+]
+
+[project.scripts]
+claude-telegram = "claude_telegram.cli:main"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-aiohttp",
+    "aioresponses",
+]
