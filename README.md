@@ -148,6 +148,12 @@ claude-telegram status    # Check if bot is running
 - Claude Code CLI installed
 - A Telegram account
 
+## Support
+
+<a href="https://buymeacoffee.com/joseparedes" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" width="200"/>
+</a>
+
 ## License
 
 MIT
